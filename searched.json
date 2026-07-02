@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1782783491878,
+    "roleName": "wistfull",
+    "version": "frazzybear",
+    "roleSought": "2011x",
+    "roleVersion": ".exe",
+    "searchedBy": "+51 933 255 867",
+    "charAge": "28",
+    "userAge": 15,
+    "userPhone": "+51 933 255 867",
+    "image": "uploads\\1782783491329-502628117.jpg",
+    "createdAt": "2026-06-30T01:38:11.351Z"
+  },
+  {
+    "id": 1782783310256,
+    "roleName": "Sonic shoolz",
+    "version": "C - TOON",
+    "roleSought": "Cordero azul ",
+    "roleVersion": "anchoa ani",
+    "searchedBy": "+51 933 255 867",
+    "charAge": "24",
+    "userAge": 15,
+    "userPhone": "+51 933 255 867",
+    "image": "uploads\\1782783309815-779123746.jpg",
+    "createdAt": "2026-06-30T01:35:09.863Z"
+  },
+  {
+    "id": 1782782937496,
+    "roleName": "Rouge the bat",
+    "version": "Moderno",
+    "roleSought": "Neo metal sonic",
+    "roleVersion": "Kronos island",
+    "searchedBy": "+52 2495 6080",
+    "charAge": "18",
+    "userAge": 17,
+    "userPhone": "+52 2495 6080",
+    "image": "uploads\\1782782936938-865615901.jpg",
+    "createdAt": "2026-06-30T01:28:57.007Z"
+  },
+  {
+    "id": 1782782763627,
+    "roleName": "Nicky the hedgehog",
+    "version": "shaddycats",
+    "roleSought": "Neo metal sonic",
+    "roleVersion": "Kronos island",
+    "searchedBy": "+52 2495 6080",
+    "charAge": "18",
+    "userAge": 17,
+    "userPhone": "+52 2495 6080",
+    "image": "uploads\\1782782762738-947134085.jpg",
+    "createdAt": "2026-06-30T01:26:02.849Z"
+  }
+]

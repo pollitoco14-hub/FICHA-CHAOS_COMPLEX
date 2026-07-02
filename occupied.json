@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1782785375489,
+    "name": "Silver ",
+    "version": "Moderno",
+    "image": "uploads\\1782785374926-20105688.jpg",
+    "userAge": 15,
+    "userPhone": "2204717553",
+    "createdAt": "2026-06-30T02:09:34.974Z"
+  },
+  {
+    "id": 1782784732977,
+    "name": "Silver ",
+    "version": "Moderno",
+    "image": "uploads\\1782784732227-9823920.jpg",
+    "userAge": 15,
+    "userPhone": "2204717553",
+    "createdAt": "2026-06-30T01:58:52.243Z"
+  },
+  {
+    "id": 1782784703519,
+    "name": "Silver ",
+    "version": "Moderno",
+    "image": "uploads\\1782784703450-14455167.jpg",
+    "userAge": 15,
+    "userPhone": "2204717553",
+    "createdAt": "2026-06-30T01:58:23.511Z"
+  },
+  {
+    "id": 1782784686804,
+    "name": "Silver ",
+    "version": "Moderno",
+    "image": "uploads\\1782784686185-789562957.jpg",
+    "userAge": 15,
+    "userPhone": "2204717553",
+    "createdAt": "2026-06-30T01:58:06.354Z"
+  },
+  {
+    "id": 1782784686255,
+    "name": "Silver ",
+    "version": "Moderno",
+    "image": "uploads\\1782784685712-686553364.jpg",
+    "userAge": 15,
+    "userPhone": "2204717553",
+    "createdAt": "2026-06-30T01:58:05.981Z"
+  },
+  {
+    "id": 1782784442594,
+    "name": "Silver ",
+    "version": "Moderno",
+    "image": "uploads\\1782784442385-539623769.jpg",
+    "userAge": 15,
+    "userPhone": "2204717553",
+    "createdAt": "2026-06-30T01:54:02.423Z"
+  },
+  {
+    "id": 1782783491652,
+    "name": "wistfull",
+    "version": "frazzybear",
+    "image": "uploads\\1782783491329-502628117.jpg",
+    "userAge": 15,
+    "userPhone": "+51 933 255 867",
+    "createdAt": "2026-06-30T01:38:11.343Z"
+  },
+  {
+    "id": 1782783310696,
+    "name": "Sonic shoolz",
+    "version": "C - TOON",
+    "image": "uploads\\1782783309815-779123746.jpg",
+    "userAge": 15,
+    "userPhone": "+51 933 255 867",
+    "createdAt": "2026-06-30T01:35:09.844Z"
+  },
+  {
+    "id": 1782782937061,
+    "name": "Rouge the bat",
+    "version": "Moderno",
+    "image": "uploads\\1782782936938-865615901.jpg",
+    "userAge": 17,
+    "userPhone": "+52 2495 6080",
+    "createdAt": "2026-06-30T01:28:56.979Z"
+  },
+  {
+    "id": 1782782762948,
+    "name": "Nicky the hedgehog",
+    "version": "shaddycats",
+    "image": "uploads\\1782782762738-947134085.jpg",
+    "userAge": 17,
+    "userPhone": "+52 2495 6080",
+    "createdAt": "2026-06-30T01:26:02.794Z"
+  },
+  {
+    "id": 1782702130442,
+    "name": "Silver ",
+    "version": "Moderno",
+    "image": "uploads\\1782702129377-511902252.jpg",
+    "userAge": 16,
+    "userPhone": "2204717553",
+    "createdAt": "2026-06-29T03:02:09.447Z"
+  }
+]

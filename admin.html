@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin - Acceso</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container" style="padding-top:40px;">
+    <div style="display:flex;justify-content:center;">
+      <button id="enterAdminButton" class="btn" style="padding:14px 22px;font-size:16px;">¿Eres admin/owner? ingresa aquí</button>
+    </div>
+    <div class="card" style="margin-top:30px;text-align:center;">
+      <h1 style="margin-bottom:10px">Panel de administración</h1>
+      <p class="muted">Chaos Complex — gestiona roles ocupados y buscados.</p>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('enterAdminButton').addEventListener('click', ()=>{
+      window.location.href = 'admin-password.html';
+    });
+  </script>
+</body>
+</html>

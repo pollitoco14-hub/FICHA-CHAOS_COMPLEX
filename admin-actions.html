@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin - Acciones</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container" style="padding-top:40px;">
+    <div class="card" style="max-width:560px;margin:0 auto;">
+      <div style="display:flex;justify-content:space-between;align-items:center; margin-bottom:18px;gap:12px;flex-wrap:wrap;">
+        <div>
+          <h1 style="margin:0">¿Qué te gustaría hacer?</h1>
+          <p class="muted" style="margin:8px 0 0">Selecciona una acción para administrar las listas.</p>
+        </div>
+        <button id="logoutBtn" class="btn" style="background:linear-gradient(135deg,#1d5fbf 0%,#3b82f6 100%);">Cerrar sesión</button>
+      </div>
+      <div style="display:grid;gap:16px;">
+        <button class="btn" id="modifyOccupied" style="width:100%;padding:16px;">Modificar los roles ocupados</button>
+        <button class="btn" id="modifySearched" style="width:100%;padding:16px;">Modificar los roles buscados</button>
+      </div>
+    </div>
+  </div>
+  <script src="admin-actions.js"></script>
+</body>
+</html>
